@@ -19,13 +19,13 @@ This path is often used on a product we do not own. The limits are firm.
 | Do | Do not |
 |---|---|
 | Use public pages and our own account, as a normal user | Use an account that is not ours, or get past a paywall |
-| Read help docs, pricing, changelogs, public API docs | Read its JS bundles, decompile it, or log its network calls |
+| Read help docs, pricing, changelogs, public API docs | Log its live network calls or replay its private endpoints |
 | Take screenshots as reference, kept in `docs/model/screens/` | Put its screenshots, words, logo or icons into our build |
 | Click through at human pace | Run crawlers, loops, load tests or fuzzers against it |
 
 Check the product's terms. Some forbid using an account to build a competing product. If ours does, say so in the model header and work from public sources only.
 
-If the client owns the app and has only lost the source, the limits on bundles and network calls lift. Run the shipped-artifact path from SKILL.md as well.
+To see how it works inside, run the take-apart path (`reference/take-apart.md`) alongside this one. It reads the app's own code on an analysis machine, with its own rules.
 
 ## List the sources
 

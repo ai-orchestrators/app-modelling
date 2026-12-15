@@ -2,7 +2,7 @@
 
 Model what actually ships. Use it on our own builds before launch, and on a client-owned app when the source is lost.
 
-**Only on an artifact we or the client own.** Never on a third party's app.
+**This page is the quick scan of our own or a client's build before launch.** To take apart any app, use [take-apart.md](take-apart.md).
 
 ## Contents
 - Web build output
@@ -85,9 +85,7 @@ Reading a packed `.asar` needs a tool that is not installed by default. Record t
 
 ## When this is not enough
 
-Some jobs need more than a scan: a full module graph of a minified bundle, mapping a bundle position back to original source, or reading compiled code. Those need a dedicated reverse-engineering tool.
-
-This skill does not ship one. Stop and tell the project owner what the job needs and why. Do not install one without their say-so, and never point one at an app we do not own.
+A full module graph of a minified bundle, reading a packed `.asar`, mapping a bundle position back to source, or reading compiled code: use the take-apart path ([take-apart.md](take-apart.md)).
 
 ## What to write in the model
 
